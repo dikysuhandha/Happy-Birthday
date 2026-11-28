@@ -1,0 +1,7 @@
+/* Font lokal (OFL) sebagai cadangan agar tampilan tetap bagus tanpa internet */
+@font-face{font-family:'Poppins Local';font-weight:300;src:url(../assets/fonts/Poppins-Light.ttf)}
+@font-face{font-family:'Poppins Local';font-weight:400;src:url(../assets/fonts/Poppins-Regular.ttf)}
+@font-face{font-family:'Poppins Local';font-weight:500;src:url(../assets/fonts/Poppins-Medium.ttf)}
+@font-face{font-family:'Poppins Local';font-weight:600 700;src:url(../assets/fonts/Poppins-Bold.ttf)}
+@font-face{font-family:'Lora Local';font-weight:400 700;src:url(../assets/fonts/Lora-Variable.ttf)}
+@font-face{font-family:'Script Local';font-weight:400 700;src:url(../assets/fonts/Lora-Italic-Variable.ttf)}
